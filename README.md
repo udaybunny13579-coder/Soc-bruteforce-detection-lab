@@ -99,6 +99,8 @@ SOC Dashboard (Brute-Force Attack Monitor)
 ## Files
 
 - `brute_force_dashboard.xml` — Splunk Classic Dashboard source, ready to import
+- `incident_report.md` — Sample SOC investigation write-up
+- `screenshots/` — Dashboard and attack simulation screenshots
 
 ## Lessons learned
 
