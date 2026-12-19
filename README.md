@@ -10,10 +10,20 @@ A hands-on SOC analyst home lab built to detect SSH brute-force attacks in real 
 ![Dashboard Detection Tables](screenshots/dashboard_detection_tables.png)
 ![Parrot Auth Log Live](screenshots/parrot_authlog_live.png)
 
+
+## Demo Videos
+
+- [Full attack-to-detection walkthrough (4:15)](https://github.com/udaybunny13579-coder/Soc-bruteforce-detection-lab/releases/download/v1.0-demo/full_attack_to_detection_demo.mp4)
+- [Dashboard detection walkthrough (2:30)](https://github.com/udaybunny13579-coder/Soc-bruteforce-detection-lab/releases/download/v1.0-demo/dashboard_detection_walkthrough.mp4)
+- [Hydra attack launch (29s)](https://github.com/udaybunny13579-coder/Soc-bruteforce-detection-lab/releases/download/v1.0-demo/hydra_attack_launch.mp4)
+- [Parrot auth.log live capture (35s)](https://github.com/udaybunny13579-coder/Soc-bruteforce-detection-lab/releases/download/v1.0-demo/parrot_authlog_live_capture.mp4)
+
+  
 <!--
 ![Main Dashboard](assets/dashboard_screenshot.png)
 ![Brute-Force Detection Table](assets/detection_table_screenshot.png)
 -->
+
 
 ## Overview
 
