@@ -56,6 +56,8 @@ SOC Dashboard (Brute-Force Attack Monitor)
 - **Splunk Universal Forwarder** — ships Parrot's auth logs to the Ubuntu indexer
 - **Splunk SPL** — field extraction, correlation, and alerting logic
 
+📄 [Import the dashboard XML](brute_force_dashboard.xml)
+
 ## Setup summary
 
 1. Installed Splunk Universal Forwarder on Parrot, configured to monitor `/var/log/auth.log`
