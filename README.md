@@ -104,6 +104,10 @@ SOC Dashboard (Brute-Force Attack Monitor)
 - Dashboard panels in Classic XML all share state through a named base search (`<search id="base">`) — a single field-extraction bug there silently breaks every dependent panel
 - Hydra's `-p` (single password) vs `-P` (password file) flag distinction matters — using the wrong case silently limits an attack simulation to a single attempt
 
+## Sample Incident Report
+
+See [incident_report.md](incident_report.md) for a full triage-and-investigation write-up of a simulated attack.
+
 ## Next steps
 
 - [ ] Add Windows machine as a second monitored endpoint (Security Event Log, EventCode 4625/4624)
