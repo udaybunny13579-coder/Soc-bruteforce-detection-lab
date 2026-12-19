@@ -4,7 +4,11 @@ A hands-on SOC analyst home lab built to detect SSH brute-force attacks in real 
 
 ## Dashboard Screenshots
 
-> _Screenshots to be added — see `assets/` folder._
+![Hydra Attack Success](screenshots/hydra_attack_success.png)
+![Dashboard Overview](screenshots/dashboard_full_overview.png)
+![Dashboard Main Panels](screenshots/dashboard_main_panels.png)
+![Dashboard Detection Tables](screenshots/dashboard_detection_tables.png)
+![Parrot Auth Log Live](screenshots/parrot_authlog_live.png)
 
 <!--
 ![Main Dashboard](assets/dashboard_screenshot.png)
